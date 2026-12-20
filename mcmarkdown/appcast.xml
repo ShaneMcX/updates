@@ -3,16 +3,20 @@
     <channel>
         <title>McMarkdown</title>
         <item>
-            <title>1.5.4</title>
-            <pubDate>Sun, 20 Dec 2026 16:24:08 +0100</pubDate>
+            <title>1.6</title>
+            <pubDate>Sun, 20 Dec 2026 16:55:00 +0100</pubDate>
             <link>https://mcx.page/mcmarkdown</link>
-            <sparkle:version>15</sparkle:version>
-            <sparkle:shortVersionString>1.5.4</sparkle:shortVersionString>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[
-- **Show in Finder** is now in more right-click menus: on tabs, the page, its Markdown, and the empty part of the sidebar.
+- **Search all notes** in a folder: press ⇧⌘F, or use the new field at the top of the sidebar.
+- **Go to a note by name:** press ⌘J and type part of it.
+- **Find in the page:** ⌘F now works while you're reading, not just in the Markdown.
+- **Other text files:** `.txt` files open like notes. Others, such as `.json`, open for reading. To see them in the sidebar, or to show `.txt` files as plain text, choose **McMarkdown → Settings…**.
+- Fixed: the Markdown sometimes started in the wrong place when you switched notes.
 ]]></description>
-            <enclosure url="https://updates.mcx.page/mcmarkdown/McMarkdown-1.5.4.dmg" length="4941445" type="application/octet-stream" sparkle:edSignature="K6drn1wDQSA1J+9ANbq91IwpW8d5JOH3Gf39kOf5ZXz8rHzuXyZTpK1LwVPk2EoyfcCmBzG3rr2rBUD98w2uAA=="/>
+            <enclosure url="https://updates.mcx.page/mcmarkdown/McMarkdown-1.6.dmg" length="5119498" type="application/octet-stream" sparkle:edSignature="q/sGOGgD+bCQPjNask1eTT5lTcvHEfPY3i+7NB0lX841XggqbLPq/LWwDnyu6bJd4+HpK12FB+MciES6tdEfDg=="/>
         </item>
     </channel>
 </rss>
