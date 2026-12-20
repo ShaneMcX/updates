@@ -3,20 +3,24 @@
     <channel>
         <title>McMarkdown</title>
         <item>
-            <title>1.9.1</title>
-            <pubDate>Sun, 20 Dec 2026 22:26:24 +0100</pubDate>
+            <title>1.9.2</title>
+            <pubDate>Sun, 20 Dec 2026 22:58:15 +0100</pubDate>
             <link>https://mcx.page/mcmarkdown</link>
-            <sparkle:version>21</sparkle:version>
-            <sparkle:shortVersionString>1.9.1</sparkle:shortVersionString>
+            <sparkle:version>22</sparkle:version>
+            <sparkle:shortVersionString>1.9.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink xml:lang="ar">https://updates.mcx.page/mcmarkdown/McMarkdown-1.9.1.ar.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="en">https://updates.mcx.page/mcmarkdown/McMarkdown-1.9.1.en.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="es-419">https://updates.mcx.page/mcmarkdown/McMarkdown-1.9.1.es-419.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="es">https://updates.mcx.page/mcmarkdown/McMarkdown-1.9.1.es.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="fr">https://updates.mcx.page/mcmarkdown/McMarkdown-1.9.1.fr.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="ru">https://updates.mcx.page/mcmarkdown/McMarkdown-1.9.1.ru.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="uk">https://updates.mcx.page/mcmarkdown/McMarkdown-1.9.1.uk.md</sparkle:releaseNotesLink>
-            <enclosure url="https://updates.mcx.page/mcmarkdown/McMarkdown-1.9.1.dmg" length="5523900" type="application/octet-stream" sparkle:edSignature="dN+t9vz1/qzFdJj9KsVL4R1FM4aXpH9Kbb5kFuotgHoWJFnULJ2LdrwNBzDmj9aGZ0Wl1+DAwFj41/G37MwHAA=="/>
+            <sparkle:releaseNotesLink xml:lang="ar">https://updates.mcx.page/mcmarkdown/McMarkdown-1.9.2.ar.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="en">https://updates.mcx.page/mcmarkdown/McMarkdown-1.9.2.en.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="es-419">https://updates.mcx.page/mcmarkdown/McMarkdown-1.9.2.es-419.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="pt-PT">https://updates.mcx.page/mcmarkdown/McMarkdown-1.9.2.pt-PT.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="zh-Hans">https://updates.mcx.page/mcmarkdown/McMarkdown-1.9.2.zh-Hans.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="es">https://updates.mcx.page/mcmarkdown/McMarkdown-1.9.2.es.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="fr">https://updates.mcx.page/mcmarkdown/McMarkdown-1.9.2.fr.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="it">https://updates.mcx.page/mcmarkdown/McMarkdown-1.9.2.it.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ro">https://updates.mcx.page/mcmarkdown/McMarkdown-1.9.2.ro.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ru">https://updates.mcx.page/mcmarkdown/McMarkdown-1.9.2.ru.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="uk">https://updates.mcx.page/mcmarkdown/McMarkdown-1.9.2.uk.md</sparkle:releaseNotesLink>
+            <enclosure url="https://updates.mcx.page/mcmarkdown/McMarkdown-1.9.2.dmg" length="5648060" type="application/octet-stream" sparkle:edSignature="Bifpm/PXikBU8FWRzjtp56JdUPA4g0aXPq3LjYnVjFPqwcb0otdm9qHf+A9UJbrTd3FC3Rt1dEHRuSjdXPGTBQ=="/>
         </item>
     </channel>
 </rss>
