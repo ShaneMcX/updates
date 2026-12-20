@@ -3,18 +3,16 @@
     <channel>
         <title>McMarkdown</title>
         <item>
-            <title>1.7</title>
-            <pubDate>Sun, 20 Dec 2026 17:08:36 +0100</pubDate>
+            <title>1.7.1</title>
+            <pubDate>Sun, 20 Dec 2026 19:24:45 +0100</pubDate>
             <link>https://mcx.page/mcmarkdown</link>
-            <sparkle:version>17</sparkle:version>
-            <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[
-- **Print a note:** press ⌘P, or choose **File → Print…**.
-- **Save a note as a PDF:** choose **File → Export as PDF…**.
-- A link to a folder now shows that folder in the sidebar.
+- Fixed: the open note's name could stay behind in the sidebar, drawn over other names, when you opened or closed folders.
 ]]></description>
-            <enclosure url="https://updates.mcx.page/mcmarkdown/McMarkdown-1.7.dmg" length="5166078" type="application/octet-stream" sparkle:edSignature="2iucXqVgwvdMpVlu1UBzYPcssf+/8aTKAuONVFJc5V4hOl6qa8+by4naUHS5vkuqm49U7b+yAOkrtk0oELHpCw=="/>
+            <enclosure url="https://updates.mcx.page/mcmarkdown/McMarkdown-1.7.1.dmg" length="5178565" type="application/octet-stream" sparkle:edSignature="lkKqi7HsKxIstSWLffDjewKSLXP7EPW3rUvNWRhR+b8hmvTF56G3PoEVByjGIfqbw51k+4PcQEI+afY6btGgBQ=="/>
         </item>
     </channel>
 </rss>
