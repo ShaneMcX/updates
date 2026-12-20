@@ -3,17 +3,16 @@
     <channel>
         <title>McMarkdown</title>
         <item>
-            <title>1.5.3</title>
-            <pubDate>Sun, 20 Dec 2026 15:29:06 +0100</pubDate>
+            <title>1.5.4</title>
+            <pubDate>Sun, 20 Dec 2026 16:24:08 +0100</pubDate>
             <link>https://mcx.page/mcmarkdown</link>
-            <sparkle:version>14</sparkle:version>
-            <sparkle:shortVersionString>1.5.3</sparkle:shortVersionString>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>1.5.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[
-- Added **McMarkdown → Check for Updates…**. If you like, McMarkdown also checks once a day. It always asks before installing.
-- Added **Help → Acknowledgments**, which lists the open source projects McMarkdown uses.
+- **Show in Finder** is now in more right-click menus: on tabs, the page, its Markdown, and the empty part of the sidebar.
 ]]></description>
-            <enclosure url="https://updates.mcx.page/mcmarkdown/McMarkdown-1.5.3.dmg" length="4933457" type="application/octet-stream" sparkle:edSignature="1AUqY1PAkgfMl52XhV73fSenYcvEK9PvFYJAxvZqOrqs2+WDkvGVMLgc8cSI2DxDj6Zqag+zQ1lyuuntaq/8DQ=="/>
+            <enclosure url="https://updates.mcx.page/mcmarkdown/McMarkdown-1.5.4.dmg" length="4941445" type="application/octet-stream" sparkle:edSignature="K6drn1wDQSA1J+9ANbq91IwpW8d5JOH3Gf39kOf5ZXz8rHzuXyZTpK1LwVPk2EoyfcCmBzG3rr2rBUD98w2uAA=="/>
         </item>
     </channel>
 </rss>
