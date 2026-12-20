@@ -3,16 +3,15 @@
     <channel>
         <title>McMarkdown</title>
         <item>
-            <title>1.7.1</title>
-            <pubDate>Sun, 20 Dec 2026 19:24:45 +0100</pubDate>
+            <title>1.8</title>
+            <pubDate>Sun, 20 Dec 2026 20:29:00 +0100</pubDate>
             <link>https://mcx.page/mcmarkdown</link>
-            <sparkle:version>18</sparkle:version>
-            <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[
-- Fixed: the open note's name could stay behind in the sidebar, drawn over other names, when you opened or closed folders.
-]]></description>
-            <enclosure url="https://updates.mcx.page/mcmarkdown/McMarkdown-1.7.1.dmg" length="5178565" type="application/octet-stream" sparkle:edSignature="lkKqi7HsKxIstSWLffDjewKSLXP7EPW3rUvNWRhR+b8hmvTF56G3PoEVByjGIfqbw51k+4PcQEI+afY6btGgBQ=="/>
+            <sparkle:releaseNotesLink xml:lang="en">https://updates.mcx.page/mcmarkdown/McMarkdown-1.8.en.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="es">https://updates.mcx.page/mcmarkdown/McMarkdown-1.8.es.md</sparkle:releaseNotesLink>
+            <enclosure url="https://updates.mcx.page/mcmarkdown/McMarkdown-1.8.dmg" length="5261699" type="application/octet-stream" sparkle:edSignature="HPpnKuPPJHSCnnCqCL2+QvJ33qXfSU5RVXNFGxi70wDTtNtv9wYZrJoZds3nJwWSjfNRXWSsyTwOPsEA3MibAA=="/>
         </item>
     </channel>
 </rss>
