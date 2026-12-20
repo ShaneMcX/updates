@@ -1,0 +1,19 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>McMarkdown</title>
+        <item>
+            <title>1.5.3</title>
+            <pubDate>Sun, 20 Dec 2026 15:29:06 +0100</pubDate>
+            <link>https://mcx.page/mcmarkdown</link>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>1.5.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+- Added **McMarkdown → Check for Updates…**. If you like, McMarkdown also checks once a day. It always asks before installing.
+- Added **Help → Acknowledgments**, which lists the open source projects McMarkdown uses.
+]]></description>
+            <enclosure url="https://updates.mcx.page/mcmarkdown/McMarkdown-1.5.3.dmg" length="4933457" type="application/octet-stream" sparkle:edSignature="1AUqY1PAkgfMl52XhV73fSenYcvEK9PvFYJAxvZqOrqs2+WDkvGVMLgc8cSI2DxDj6Zqag+zQ1lyuuntaq/8DQ=="/>
+        </item>
+    </channel>
+</rss>
