@@ -3,24 +3,24 @@
     <channel>
         <title>McMarkdown</title>
         <item>
-            <title>2.1.1</title>
-            <pubDate>Mon, 21 Dec 2026 12:46:11 +0100</pubDate>
+            <title>2.2</title>
+            <pubDate>Mon, 21 Dec 2026 23:07:03 +0100</pubDate>
             <link>https://mcx.page/mcmarkdown</link>
-            <sparkle:version>25</sparkle:version>
-            <sparkle:shortVersionString>2.1.1</sparkle:shortVersionString>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>2.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink xml:lang="ar">https://updates.mcx.page/mcmarkdown/McMarkdown-2.1.1.ar.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="en">https://updates.mcx.page/mcmarkdown/McMarkdown-2.1.1.en.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="es-419">https://updates.mcx.page/mcmarkdown/McMarkdown-2.1.1.es-419.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="pt-PT">https://updates.mcx.page/mcmarkdown/McMarkdown-2.1.1.pt-PT.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="zh-Hans">https://updates.mcx.page/mcmarkdown/McMarkdown-2.1.1.zh-Hans.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="es">https://updates.mcx.page/mcmarkdown/McMarkdown-2.1.1.es.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="fr">https://updates.mcx.page/mcmarkdown/McMarkdown-2.1.1.fr.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="it">https://updates.mcx.page/mcmarkdown/McMarkdown-2.1.1.it.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="ro">https://updates.mcx.page/mcmarkdown/McMarkdown-2.1.1.ro.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="ru">https://updates.mcx.page/mcmarkdown/McMarkdown-2.1.1.ru.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="uk">https://updates.mcx.page/mcmarkdown/McMarkdown-2.1.1.uk.md</sparkle:releaseNotesLink>
-            <enclosure url="https://updates.mcx.page/mcmarkdown/McMarkdown-2.1.1.dmg" length="6006309" type="application/octet-stream" sparkle:edSignature="Fy1daSImDqSzeGTsnPhMQCXQ0raEGw7EL9iMUYa9A+HZRzyWJFP+qNtu55WFUc/7pLWxisLlGBiCTflpitWVCA=="/>
+            <sparkle:releaseNotesLink xml:lang="ar">https://updates.mcx.page/mcmarkdown/McMarkdown-2.2.ar.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="en">https://updates.mcx.page/mcmarkdown/McMarkdown-2.2.en.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="es-419">https://updates.mcx.page/mcmarkdown/McMarkdown-2.2.es-419.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="pt-PT">https://updates.mcx.page/mcmarkdown/McMarkdown-2.2.pt-PT.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="zh-Hans">https://updates.mcx.page/mcmarkdown/McMarkdown-2.2.zh-Hans.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="es">https://updates.mcx.page/mcmarkdown/McMarkdown-2.2.es.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="fr">https://updates.mcx.page/mcmarkdown/McMarkdown-2.2.fr.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="it">https://updates.mcx.page/mcmarkdown/McMarkdown-2.2.it.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ro">https://updates.mcx.page/mcmarkdown/McMarkdown-2.2.ro.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ru">https://updates.mcx.page/mcmarkdown/McMarkdown-2.2.ru.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="uk">https://updates.mcx.page/mcmarkdown/McMarkdown-2.2.uk.md</sparkle:releaseNotesLink>
+            <enclosure url="https://updates.mcx.page/mcmarkdown/McMarkdown-2.2.dmg" length="6072679" type="application/octet-stream" sparkle:edSignature="y76HJSuX/aSLScPr6MR/2j0V9D49Jtkz7DAVXoex0NO0sfNuzZQU0aD1jy1WBymW5Xjkvvyn+2r+WVv/3hUmCw=="/>
         </item>
     </channel>
 </rss>
