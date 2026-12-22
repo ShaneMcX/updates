@@ -1,0 +1,9 @@
+# Files that Cloudflare doesn't publish.
+.git
+.wrangler
+node_modules
+wrangler.jsonc
+.gitignore
+.nojekyll
+CNAME
+README.md

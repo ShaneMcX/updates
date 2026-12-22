@@ -1,0 +1,14 @@
+{
+  // Cloudflare serves these files at updates.atomicpug.com, as GitHub Pages does at updates.mcx.page (CNAME).
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "atomicpug-updates",
+  "compatibility_date": "2026-12-01",
+  "routes": [
+    { "pattern": "updates.atomicpug.com", "custom_domain": true }
+  ],
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": "."
+  }
+}
