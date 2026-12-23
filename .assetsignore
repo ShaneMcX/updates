@@ -7,3 +7,4 @@ wrangler.jsonc
 .nojekyll
 CNAME
 README.md
+SECURITY.md
