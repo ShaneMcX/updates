@@ -1,26 +1,31 @@
-<?xml version="1.0" standalone="yes"?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>McMarkdown</title>
+        <sparkle:bundleIdentifier>page.mcx.McMarkdown</sparkle:bundleIdentifier>
         <item>
-            <title>2.2.3</title>
-            <pubDate>Wed, 23 Dec 2026 01:31:24 +0100</pubDate>
+            <title>2.2.4</title>
+            <pubDate>Wed, 23 Dec 2026 11:53:32 +0100</pubDate>
             <link>https://atomicpug.com/mcmarkdown/</link>
-            <sparkle:version>29</sparkle:version>
-            <sparkle:shortVersionString>2.2.3</sparkle:shortVersionString>
+            <sparkle:version>30</sparkle:version>
+            <sparkle:shortVersionString>2.2.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink xml:lang="ar">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.2.3.ar.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="en">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.2.3.en.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="es-419">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.2.3.es-419.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="pt-PT">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.2.3.pt-PT.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="zh-Hans">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.2.3.zh-Hans.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="es">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.2.3.es.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="fr">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.2.3.fr.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="it">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.2.3.it.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="ro">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.2.3.ro.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="ru">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.2.3.ru.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="uk">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.2.3.uk.md</sparkle:releaseNotesLink>
-            <enclosure url="https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.2.3.dmg" length="6081599" type="application/octet-stream" sparkle:edSignature="J8ebGopan9Cu95ZV+nrFAPwYq5Qj9TtPDNPGKjFrtTaci68sMWuRdo5MRF8q5mFZ56bH5XX9qfE/BsSVJe1TCw=="/>
+            <sparkle:releaseNotesLink xml:lang="ar" sparkle:edSignature="9eyYdJiCximaQsifKmF4n3kOUreLlgoXiOM+LVNiM12GNEuvVV/EoZgnGO4bDPYd0BshoXFAdaliw76aUItuAg==" sparkle:length="568">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.2.4.ar.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="en" sparkle:edSignature="BrRxZDtRqzcWtjYuvgF5ikmxf/Ybi2a6NKDivOraFag+wntTltZaRzNhJq8+FMagWfqQ4C3o0QU/q0hXSTF+Bw==" sparkle:length="377">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.2.4.en.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="es-419" sparkle:edSignature="mIfXMqbi2UVdiBwKNovC5RdEUMQv1OzzPkRj9oG5aB2eXJiPUOPaa6iNzM96FZKdtURWM4fWfPdo4OM6UdVhCw==" sparkle:length="451">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.2.4.es-419.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="pt-PT" sparkle:edSignature="tlU2e4SaVH6YeYq3jMGsUXkKzgGnhp17KdifRJbzSlH8U985cm283K9YMdcp+eHm3em7CJCgO1tmj1mNB20FBQ==" sparkle:length="431">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.2.4.pt-PT.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="zh-Hans" sparkle:edSignature="dBhC7pPibVm2Iu+Zi08+TKlgdXmx5RYlFxoE3pLEZyRsxPFqnsIdNoTFtXieUSTJXrRAeplgvvTrJKZHOxZACg==" sparkle:length="373">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.2.4.zh-Hans.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="es" sparkle:edSignature="mdlUwswD7fzdbDQStiIQRw55sLcsw802ffUa0bRxngIMh0dLeMl6o8l322WJD/lqCmFzwlUY6hTLGZfKuc1UCQ==" sparkle:length="449">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.2.4.es.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="fr" sparkle:edSignature="6gM8CDVHWslmLt3HQnF40/rjFGa3OSPJKVtLL2wFNpKosAK7YhWSSkyO4UjmQuklVd3Sg+czLFaRtCdgKvGbCQ==" sparkle:length="493">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.2.4.fr.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="it" sparkle:edSignature="BQY4Gd1MiYzPI78cptgw+y/h4TgR9Kig8baxq1rWZx0Rnyve1kfb+Rnl6IuJovFVap54VASJDmeOL6R9x2tECA==" sparkle:length="446">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.2.4.it.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ro" sparkle:edSignature="YmdKzry1dMC2wRPaBr+G7IRKeUeVEz8YLh02kLP7PbQ+/LeuHUh3wZyj8bIH718XVbAZ4q8sDh1tTGW2Q61bAw==" sparkle:length="463">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.2.4.ro.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ru" sparkle:edSignature="W/n7HgyFR+6RE+QVyeYFuUt0IrBM20K6czBThhmCL8qNh7s9xXCRbrlWbGi8PqS//SC2FtwozpqtB1xYzAoIAw==" sparkle:length="750">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.2.4.ru.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="uk" sparkle:edSignature="iX827Aw7nMblEgzZHLkUJpylrPoW9XFtu9xBzGg3xKdJ3sV6d4do/70p2vcFw/I1njivkFwR8lhFNg60lJmdAA==" sparkle:length="725">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.2.4.uk.md</sparkle:releaseNotesLink>
+            <enclosure url="https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.2.4.dmg" length="6088528" type="application/octet-stream" sparkle:edSignature="jhmeWqXmAv330a1no6V1SP8gCWbPAd8NWqP6PEELou3VHnt9WdYx2933A4ju2vd5JrO8/RtbLobiFMdv2O0nAQ=="></enclosure>
         </item>
     </channel>
-</rss>
+</rss><!-- sparkle-signatures:
+edSignature: ksmGhh7yyWUVI2pq4xNvzJexvRRgvTAr9Or2R9ulGob8TBsVb5xHQuMLQlTtRpVcDc6ERW7hrTSt6nbNn8VxAw==
+length: 4214
+-->
