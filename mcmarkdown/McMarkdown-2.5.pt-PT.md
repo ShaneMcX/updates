@@ -1,0 +1,16 @@
+
+- **Diagramas:** um bloco de código marcado com `mermaid` aparece agora como um desenho, em Leitura, na pré-visualização em direto, em papel e nos PDF.
+- **Fórmulas:** escreva LaTeX entre sinais de dólar, como no GitHub, e aparece como uma fórmula.
+- **Estrutura:** clique em **Estrutura** na parte inferior da barra lateral, ou prima ⌃⌘O, para ver os títulos da nota. Clique num para ir até lá.
+- **A pré-visualização em direto já não é beta.** Muitos pormenores aparecem agora como em Leitura, e o texto que escreve logo abaixo de um parágrafo já não salta para dentro dele.
+- **Notas de rodapé:** escolha **Formatação → Adicionar nota de rodapé**, ou escreva `[^nome]`, para ir para uma linha para o texto da nota de rodapé. Prima Return ou Esc para voltar.
+- **Mais no menu Formatação:** riscado, código, realce, títulos, listas, tarefas, citações e blocos de código.
+- **Imagens:** arraste uma imagem para uma nota enquanto a edita, ou cole-a. O McMarkdown copia-a para junto da nota e mostra-a.
+- **Ver uma nota no Finder:** selecione um ficheiro Markdown e prima a barra de espaço para o ver como uma página. Das imagens aparece apenas o nome.
+- **Ficheiros do Finder:** largue ficheiros numa pasta da barra lateral para colocar cópias nela.
+- **Códigos de emoji:** `:tada:` aparece como 🎉, como no GitHub.
+- **Contagem de palavras:** escolha **Visualização → Mostrar contagem de palavras** para ver quantas palavras tem a nota, ou o texto que selecionar.
+- **Parênteses e aspas:** o McMarkdown pode fechá-los por si ao escrever. Ative esta opção em **McMarkdown → Definições…**.
+- **Acessibilidade:** mova a linha entre o Markdown e a página com ⌃⌘← e ⌃⌘→. O VoiceOver diz agora quantas correspondências uma pesquisa encontrou, quando outra aplicação alterou a sua nota e em que tipo de destaque está. Se tiver ativado um contraste maior nas Definições do Sistema, as notas usam cores mais fortes.
+- **Aspas e travessões tal como os escreveu:** Leitura já não transforma aspas retas em curvas, nem `--` num travessão.
+- Os caminhos longos em código passam agora para a linha seguinte em Leitura, e o texto novo já não fica sem formatação depois de um ficheiro mudar no disco.

@@ -1,0 +1,16 @@
+
+- **Diagrammi:** un blocco di codice contrassegnato con `mermaid` ora appare come un disegno, in Lettura, nell’anteprima dal vivo, su carta e nei PDF.
+- **Formule:** scrivi LaTeX tra segni di dollaro, come su GitHub, e appare come una formula.
+- **Struttura:** fai clic su **Struttura** in fondo alla barra laterale, o premi ⌃⌘O, per vedere i titoli della nota. Fai clic su un titolo per raggiungerlo.
+- **L’anteprima dal vivo non è più in beta.** Molti dettagli ora appaiono come in Lettura, e il testo che scrivi subito sotto un paragrafo non salta più al suo interno.
+- **Note a piè di pagina:** scegli **Formato → Aggiungi nota a piè di pagina**, o digita `[^nome]`, per andare a una riga per il testo della nota a piè di pagina. Premi Invio o Esc per tornare indietro.
+- **Altri comandi nel menu Formato:** barrato, codice, evidenziato, titoli, elenchi, attività, citazioni e blocchi di codice.
+- **Immagini:** trascina un’immagine in una nota mentre la modifichi, o incollala. McMarkdown la copia accanto alla nota e la mostra.
+- **Guardare una nota nel Finder:** seleziona un file Markdown e premi la barra spaziatrice per vederlo come una pagina. Delle immagini appare solo il nome.
+- **File dal Finder:** rilascia dei file su una cartella della barra laterale per metterne lì una copia.
+- **Codici emoji:** `:tada:` appare come 🎉, come su GitHub.
+- **Conteggio parole:** scegli **Vista → Mostra conteggio parole** per vedere quante parole ha la nota, o il testo che selezioni.
+- **Parentesi e virgolette:** McMarkdown può chiuderle per te mentre scrivi. Attiva l’opzione in **McMarkdown → Impostazioni…**.
+- **Accessibilità:** sposta la linea tra il Markdown e la pagina con ⌃⌘← e ⌃⌘→. VoiceOver ora dice quante corrispondenze ha trovato una ricerca, quando un’altra app ha modificato la tua nota e in che tipo di riquadro ti trovi. Se hai attivato un contrasto più alto nelle Impostazioni di Sistema, le note usano colori più decisi.
+- **Virgolette e trattini come li hai scritti:** Lettura non trasforma più le virgolette dritte in curve, né `--` in un trattino lungo.
+- I percorsi lunghi nel codice ora vanno a capo in Lettura, e il nuovo testo non resta più senza formattazione dopo che un file è cambiato sul disco.

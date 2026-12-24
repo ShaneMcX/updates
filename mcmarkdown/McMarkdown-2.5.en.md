@@ -1,0 +1,16 @@
+
+- **Diagrams:** a code block marked `mermaid` now shows as a drawing, in Reading, in live preview, on paper and in PDFs.
+- **Formulas:** write LaTeX between dollar signs, as on GitHub, and it shows as a formula.
+- **Outline:** click **Outline** at the bottom of the sidebar, or press ⌃⌘O, to see the note’s headings. Click one to go there.
+- **Live preview is no longer in beta.** Many details now look as they do in Reading, and text you type right below a paragraph no longer jumps up into it.
+- **Footnotes:** choose **Format → Add Footnote**, or type `[^name]`, to go to a line for the footnote’s text. Press Return or Escape to go back.
+- **More in the Format menu:** strikethrough, code, highlight, headings, lists, tasks, quotes and code blocks.
+- **Pictures:** drag a picture into a note while you edit, or paste it. McMarkdown copies it beside the note and shows it.
+- **Look at a note in Finder:** select a Markdown file and press Space to see it as a page. Pictures appear by name only.
+- **Files from Finder:** drop files on a folder in the sidebar to put copies there.
+- **Emoji codes:** `:tada:` shows as 🎉, as on GitHub.
+- **Word count:** choose **View → Show Word Count** to see the number of words in the note, or in the text you select.
+- **Brackets and quotes:** McMarkdown can close them for you as you type. Turn it on in **McMarkdown → Settings…**.
+- **Accessibility:** move the line between Markdown and page with ⌃⌘← and ⌃⌘→. VoiceOver now says how many matches a search found, when another app changed your note, and what kind of callout you’re in. With higher contrast turned on in System Settings, notes use stronger colors.
+- **Quotes and dashes as you typed them:** Reading no longer turns straight quotes into curly ones, or `--` into a dash.
+- Long paths in code now wrap in Reading, and new text no longer stays without its formatting after a file changed on disk.

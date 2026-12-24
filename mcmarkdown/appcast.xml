@@ -5,28 +5,28 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>McMarkdown</title>
         <sparkle:bundleIdentifier>page.mcx.McMarkdown</sparkle:bundleIdentifier>
         <item>
-            <title>2.4</title>
-            <pubDate>Wed, 23 Dec 2026 23:07:45 +0100</pubDate>
+            <title>2.5</title>
+            <pubDate>Thu, 24 Dec 2026 18:10:53 +0100</pubDate>
             <link>https://atomicpug.com/mcmarkdown/</link>
-            <sparkle:version>32</sparkle:version>
-            <sparkle:shortVersionString>2.4</sparkle:shortVersionString>
+            <sparkle:version>33</sparkle:version>
+            <sparkle:shortVersionString>2.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink xml:lang="ar" sparkle:edSignature="vg4WoFFh0T+584gQ7qoVkzY4XmEhHDlo4uhgzWeky8rAVL0LoWP4farGhfBlqd5T+pM6Diqmj5x5Vl38EEKjBA==" sparkle:length="755">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.4.ar.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="en" sparkle:edSignature="wIlNwWsEmhZbnIraQSC0GOuR9fEx/TtGihOZxscZ3K6VkAkmkK836jQR0kp4Y7/4Ro7xPVFLTuw6XYjNqbp0DQ==" sparkle:length="477">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.4.en.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="ar-MA" sparkle:edSignature="H2VT9RFyeoZPZF5pxtNvr0DQnkEtCkwdMMrIKwI3uvg8RESpIjEzIeWqsTzG7YH15pKfSKSzm+OsP1LkE55UBg==" sparkle:length="795">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.4.ar-MA.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="es-419" sparkle:edSignature="TFTru2sLuxK/ggmgx+kpYcnjEtOayl54jm9px2acg3gfAyi5/i1972vGxmKfvw8TXGzgGUcJjM64Cf3kUqrvAQ==" sparkle:length="594">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.4.es-419.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="pt-PT" sparkle:edSignature="dxuqP0REOWbcDNYLoY05RHyGoQxU2urR16zud37i2x6ynQXjadBpw5U7XOERDdKB9N5+OscURGUP9V/cKnczCQ==" sparkle:length="591">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.4.pt-PT.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="zh-Hans" sparkle:edSignature="R5CfnpxL4r5TDTQK7aPHt5Q/DMUxHNFIMxhuaBYEAg6dJRMtgU9gvh1uh1y/B/Fif4n8bLkSgG5p7gHCt4zhAQ==" sparkle:length="523">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.4.zh-Hans.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="es" sparkle:edSignature="2N4+Hi7+FzCjGaWGx40bJgD9CtRPnR63znjkzRHhZ7sFjyFaeorjZk8QxFYPGmxUKIuFHrK3YyWOXMQ6qnusAw==" sparkle:length="583">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.4.es.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="fr" sparkle:edSignature="4BPd7+Hsa5NJG2emNW/Zf4n/9p6rdnOHxrNSzAfQj5jsj8awRU5jdYX5/MTZl6xdO4h0p6DntpoE7S/ednJNAQ==" sparkle:length="609">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.4.fr.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="it" sparkle:edSignature="ydt8awdOjex0zVVa5PPx7jRp3msd6RzP5K6L1IHwfaiwOaX14zN0RgNfIHtA5YWgmB9yB4er6QFEAwr8ZN9sBQ==" sparkle:length="561">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.4.it.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="ro" sparkle:edSignature="Gl75O2K9GvUKTw6BcZ+pJuJlSCpHaQTwd/bCxry1uTadBnPe8nCAAuwnxMgL58obsQYk3bC3nV2xoAeZC3LeBw==" sparkle:length="595">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.4.ro.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="ru" sparkle:edSignature="VLCcntH5Rffrw6XHHtiwZtlBUy0vbQvpgf28fIV6TizuQ+xtyHE9BQWILxTpCpkR1weJZAZPYG8xJV6GKOUlCg==" sparkle:length="949">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.4.ru.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="uk" sparkle:edSignature="dkQTGiZxxAnsOqL2KUOLIjC9GVUsgm2fdrJjdgtF6G9kNcSz4AVi8pqSW6+nqzOOV/Md6DJaOEDNVUy5x5ntBA==" sparkle:length="969">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.4.uk.md</sparkle:releaseNotesLink>
-            <enclosure url="https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.4.dmg" length="6193059" type="application/octet-stream" sparkle:edSignature="MZYI5T4mXbQRTlUqJldVn7JLnDO8sbQfktaI0VoKc1pV+DLofXrLKHMlpUyfLXV09TPQSVI5XbqO3IHs9F8HAQ=="></enclosure>
+            <sparkle:releaseNotesLink xml:lang="ar" sparkle:edSignature="A/Sv6heK+lYlKe7WwGX5ZzzNbw7jrXvOQyTqeO2af2g6VgBi9kM2kWzzkCpOD9E58iMVNiki0WIblHjaCrAqBw==" sparkle:length="3231">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.5.ar.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="en" sparkle:edSignature="h9eeJLhGGPrIQph939a9Rjs04CBSoqrWbVU1KrEIRCPp9JL1U5bg4UOVhSx+ETeS4V/MMGaVHFjML4dB5tpODQ==" sparkle:length="1931">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.5.en.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ar-MA" sparkle:edSignature="nkp5f03IW23Aeqn7+MAENratXevx/p3gOG6/uH2U2XPkh0dUS5t6Hnv/qSF0vwhzTIwl5RITSHSEbMLvht16Cw==" sparkle:length="3155">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.5.ar-MA.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="es-419" sparkle:edSignature="fVAok4UpiEI+xXhFcFq3OWNt1pjg43GzzNj+nqKAs4jO27ItycphkhzGGWKsz33t06MBIi0NwgyghGrPPoOKCA==" sparkle:length="2262">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.5.es-419.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="pt-PT" sparkle:edSignature="Ply7JxV/f2B3OQLesU39w6uqux0SpGnvhm6sFZrzyRS4KDItZN/AAXLQnamyXDfYpBfEY3BuDRNiDmcq9aZ+DA==" sparkle:length="2271">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.5.pt-PT.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="zh-Hans" sparkle:edSignature="3bD8G8WFamc/KSL4MmlBBnkISXhQr5ejD3ltqKPGzEKcBA9OLWZbwZYXRtN4+JweOwmEv4ld06cFzgnTvlidCA==" sparkle:length="2155">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.5.zh-Hans.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="es" sparkle:edSignature="hp99PcKXpca+BhQXIdrZJ6fM8uSwqnhfXqew/JnC74Xkxywpq2Kn+q0oYCK2AKyx8xOO0PQaIOci1M5hPRJfBw==" sparkle:length="2258">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.5.es.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="fr" sparkle:edSignature="FNZRitcAZvjPpDV+111rNHQAVD7e/4kpqI9QMuY94nuBQkzJDLXbJwNS/1vX4M1ig1wW+4OffEOgA1pL+NHjDA==" sparkle:length="2508">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.5.fr.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="it" sparkle:edSignature="cXIYLyflIBCxADdHzKpbCLwCiiIl4+vNEq9Yin0C/2aYS+345fzdWaI4H1K8zrrU86+p4PE7R3fMPab55D4mCw==" sparkle:length="2284">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.5.it.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ro" sparkle:edSignature="OgQd4ALk5kQiNCha2VWUrF5jSVJYLk/PKuH4eS3BdDCtt5yVP9QKQ/c++YIIMqOggRMbwbIN/7m0opZone5YAA==" sparkle:length="2332">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.5.ro.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ru" sparkle:edSignature="FjMWFq6BoCmcVLniixTD8F7VH2dCGWK4zO2772qI4+8Kvuu03UGcGE1XEd3+5ZFxhZXR0wVnK0u8kTpyGKddCw==" sparkle:length="3688">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.5.ru.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="uk" sparkle:edSignature="BpQj8nXq03MQOIB9cU1uJmPTUOaIkKcyo9XG4OBU1MHGG3GU0+3KKBsyTXGT2rJZVHjWlm+jJdLCXDE/Ay/ZBQ==" sparkle:length="3652">https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.5.uk.md</sparkle:releaseNotesLink>
+            <enclosure url="https://updates.atomicpug.com/mcmarkdown/McMarkdown-2.5.dmg" length="10614062" type="application/octet-stream" sparkle:edSignature="/hLa4ujaOwfAg5ZGOqCPFPor3jM33E9NU2EIZH81AogIxaAe0oCaaTkcRjBeDMarNyDTy2bOyqxWhlkOu4CQDA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Tpv7gv/3KcVxeTHue82QnIVxJGL//G6NK7tyQLEzuEKCbDYZ4OPtY2g/FQbRy2wRNrSyRBV9/qcH0hNtCzVXCw==
-length: 4465
+edSignature: a1haIGcTxUaFp5JX2afEYtD1XQjKCBkx6sExLDjlEPRIJZeXqWAEH8ZDY76m8C1tz5UtzREn8EdDx9sbgWFdDA==
+length: 4478
 -->

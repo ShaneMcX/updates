@@ -1,0 +1,16 @@
+
+- **Diagrame:** un bloc de cod marcat cu `mermaid` apare acum ca desen, în Citire, în previzualizarea live, pe hârtie și în PDF-uri.
+- **Formule:** scrieți LaTeX între semne dolar, ca pe GitHub, și apare ca formulă.
+- **Structură:** faceți clic pe **Structură** în partea de jos a barei laterale sau apăsați ⌃⌘O pentru a vedea titlurile notiței. Faceți clic pe unul pentru a ajunge acolo.
+- **Previzualizarea live nu mai este beta.** Multe detalii arată acum ca în Citire, iar textul scris imediat sub un paragraf nu mai sare în el.
+- **Note de subsol:** alegeți **Format → Adăugați notă de subsol** sau scrieți `[^nume]` pentru a ajunge la un rând pentru textul notei de subsol. Apăsați Retur sau Escape pentru a reveni.
+- **Mai multe în meniul Format:** text tăiat cu o linie, cod, evidențiere, titluri, liste, sarcini, citate și blocuri de cod.
+- **Imagini:** trageți o imagine într-o notiță în timp ce o editați sau lipiți-o. McMarkdown o copiază lângă notiță și o afișează.
+- **Vizualizarea unei notițe în Finder:** selectați un fișier Markdown și apăsați bara de spațiu pentru a-l vedea ca pe o pagină. Din imagini apare doar numele.
+- **Fișiere din Finder:** plasați fișiere pe un dosar din bara laterală pentru a pune copii acolo.
+- **Coduri emoji:** `:tada:` apare ca 🎉, ca pe GitHub.
+- **Numărul de cuvinte:** alegeți **Afișare → Afișați numărul de cuvinte** pentru a vedea câte cuvinte are notița sau textul selectat.
+- **Paranteze și ghilimele:** McMarkdown le poate închide în locul dvs. în timp ce scrieți. Activați opțiunea în **McMarkdown → Configurări…**.
+- **Accesibilitate:** mutați linia dintre Markdown și pagină cu ⌃⌘← și ⌃⌘→. VoiceOver spune acum câte potriviri a găsit o căutare, când o altă aplicație v-a modificat notița și în ce tip de casetă de atenționare vă aflați. Dacă ați activat un contrast mai mare în Configurări sistem, notițele folosesc culori mai puternice.
+- **Ghilimele și linii așa cum le-ați scris:** Citire nu mai transformă ghilimelele drepte în ghilimele curbate și nici `--` în linie de dialog.
+- Căile lungi din cod trec acum pe rândul următor în Citire, iar textul nou nu mai rămâne fără formatare după ce un fișier s-a modificat pe disc.

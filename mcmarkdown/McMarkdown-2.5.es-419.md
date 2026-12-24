@@ -1,0 +1,16 @@
+
+- **Diagramas:** un bloque de código marcado como `mermaid` se muestra ahora como un dibujo, en Lectura, en la vista previa en vivo, en papel y en los PDF.
+- **Fórmulas:** escribe LaTeX entre signos de dólar, como en GitHub, y se muestra como una fórmula.
+- **Esquema:** haz clic en **Esquema**, en la parte inferior de la barra lateral, o presiona ⌃⌘O, para ver los títulos de la nota. Haz clic en uno para ir allí.
+- **La vista previa en vivo ya no es beta.** Muchos detalles se ven ahora como en Lectura, y el texto que escribes justo debajo de un párrafo ya no salta a él.
+- **Notas al pie:** elige **Formato → Agregar nota al pie**, o escribe `[^nombre]`, para ir a una línea para el texto de la nota al pie. Presiona Retorno o Esc para volver.
+- **Más en el menú Formato:** tachado, código, resaltado, títulos, listas, tareas, citas y bloques de código.
+- **Imágenes:** arrastra una imagen a una nota mientras la editas, o pégala. McMarkdown la copia junto a la nota y la muestra.
+- **Ver una nota en Finder:** selecciona un archivo Markdown y presiona la barra espaciadora para verlo como una página. De las imágenes solo aparece el nombre.
+- **Archivos desde Finder:** suelta archivos sobre una carpeta de la barra lateral para poner copias en ella.
+- **Códigos de emoji:** `:tada:` se muestra como 🎉, como en GitHub.
+- **Conteo de palabras:** elige **Visualización → Mostrar conteo de palabras** para ver cuántas palabras tiene la nota, o el texto que selecciones.
+- **Paréntesis y comillas:** McMarkdown puede cerrarlos por ti al escribir. Actívalo en **McMarkdown → Configuración…**.
+- **Accesibilidad:** mueve la línea entre el Markdown y la página con ⌃⌘← y ⌃⌘→. VoiceOver dice ahora cuántas coincidencias encontró una búsqueda, cuándo otra app cambió tu nota y en qué tipo de aviso estás. Si activaste un mayor contraste en Configuración del Sistema, las notas usan colores más intensos.
+- **Comillas y guiones tal como los escribes:** Lectura ya no convierte las comillas rectas en tipográficas ni `--` en una raya.
+- Las rutas largas en código ahora pasan a la línea siguiente en Lectura, y el texto nuevo ya no se queda sin formato después de que un archivo cambie en el disco.

@@ -1,0 +1,16 @@
+
+- **Diagrammes :** un bloc de code marqué `mermaid` s’affiche désormais comme un dessin, en Lecture, dans l’aperçu en direct, sur papier et dans les PDF.
+- **Formules :** écrivez du LaTeX entre des signes dollar, comme sur GitHub, et il s’affiche comme une formule.
+- **Plan :** cliquez sur **Plan** en bas de la barre latérale, ou appuyez sur ⌃⌘O, pour voir les titres de la note. Cliquez sur un titre pour y aller.
+- **L’aperçu en direct n’est plus en bêta.** De nombreux détails s’affichent désormais comme en Lecture, et le texte saisi juste sous un paragraphe ne remonte plus dans celui-ci.
+- **Notes de bas de page :** choisissez **Format → Ajouter une note de bas de page**, ou tapez `[^nom]`, pour aller à une ligne destinée au texte de la note de bas de page. Appuyez sur Retour ou Échap pour revenir.
+- **Plus de choix dans le menu Format :** barré, code, surlignage, titres, listes, tâches, citations et blocs de code.
+- **Images :** faites glisser une image dans une note pendant que vous la modifiez, ou collez-la. McMarkdown la copie à côté de la note et l’affiche.
+- **Consulter une note dans le Finder :** sélectionnez un fichier Markdown et appuyez sur la barre d’espace pour le voir comme une page. Seul le nom des images apparaît.
+- **Fichiers depuis le Finder :** déposez des fichiers sur un dossier de la barre latérale pour y placer des copies.
+- **Codes d’emoji :** `:tada:` s’affiche comme 🎉, comme sur GitHub.
+- **Nombre de mots :** choisissez **Présentation → Afficher le nombre de mots** pour voir combien de mots contient la note, ou le texte sélectionné.
+- **Parenthèses et guillemets :** McMarkdown peut les fermer pour vous pendant la saisie. Activez cette option dans **McMarkdown → Réglages…**.
+- **Accessibilité :** déplacez la ligne entre le Markdown et la page avec ⌃⌘← et ⌃⌘→. VoiceOver indique désormais combien d’occurrences une recherche a trouvées, quand une autre app a modifié votre note et dans quel type d’encadré vous vous trouvez. Si vous avez activé un contraste plus élevé dans Réglages Système, les notes utilisent des couleurs plus marquées.
+- **Guillemets et tirets tels que vous les tapez :** Lecture ne transforme plus les guillemets droits en guillemets courbes, ni `--` en tiret.
+- Les longs chemins dans le code passent désormais à la ligne en Lecture, et le nouveau texte ne reste plus sans mise en forme après la modification d’un fichier sur le disque.
