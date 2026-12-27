@@ -1,0 +1,4 @@
+# Headers that Cloudflare adds to every answer from updates.atomicpug.com.
+/*
+  Strict-Transport-Security: max-age=31536000
+  X-Content-Type-Options: nosniff
